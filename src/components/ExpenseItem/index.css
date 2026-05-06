@@ -1,0 +1,69 @@
+.item {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+/* Description */
+.item span:nth-child(1) {
+  font-weight: 500;
+}
+
+/* Category pill */
+.item span:nth-child(2) {
+  padding: 4px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  width: fit-content;
+}
+
+/* Amount */
+.item span:nth-child(3) {
+  font-weight: bold;
+}
+
+/* Delete button */
+.item button {
+  background: transparent;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.item button:hover {
+  background: #f2f2f2;
+}
+
+/* Category Colors */
+.item span:nth-child(2):contains("Food") {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.item span:nth-child(2):contains("Transport") {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.item span:nth-child(2):contains("Entertainment") {
+  background: #fce7f3;
+  color: #be185d;
+}
+
+.item span:nth-child(2):contains("Utilities") {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.item span:nth-child(2):contains("Health") {
+  background: #ecfdf5;
+  color: #047857;
+}
